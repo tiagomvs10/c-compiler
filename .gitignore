@@ -1,0 +1,43 @@
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+compiler
+
+# Log files 
+*.log
+
+# Generated Assembly
+*.asm
+output.asm
+*.hex
+# Except demo Assembly
+!examples/demo_expected.asm
+
+# Source assembly that must stay tracked despite the *.asm / *.hex globs above.
+!runtime/
+!runtime/*.asm
+!assembler/tests/cases/
+!assembler/tests/cases/*.asm
+
+# Editor / IDE
+.vscode/
+.ci_artifacts/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+compiler.dSYM/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Report 
+compiler-report/ 
+references/
